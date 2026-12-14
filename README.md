@@ -1,6 +1,6 @@
 # Cell Organelles
 
-[Open Cell Organelles](https://dr-garcia-cell-organelles.netlify.app/) · [Chapter 3 Cells](https://dr-garcia-chapter-3.netlify.app/) · [Membrane Transport](https://dr-garcia-membrane-transport.netlify.app/) · [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/)
+[Open Cell Organelles](https://dr-garcia-cell-organelles.netlify.app/) · [Chapter 3 Cells](https://dr-garcia-composite-cell.netlify.app/) · [Membrane Transport](https://dr-garcia-membrane-transport.netlify.app/) · [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/)
 
 How does a cell make a milk protein and send it outside? Follow the protein through a secretory cell, then compare the structures that supply energy, recycle materials, support the cell and move substances.
 

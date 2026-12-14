@@ -1,6 +1,6 @@
 # Cell Organelles handoff · December 14, 2026
 
-[Open Cell Organelles](https://dr-garcia-cell-organelles.netlify.app/) · [Chapter 3 Cells](https://dr-garcia-chapter-3.netlify.app/) · [Membrane Transport](https://dr-garcia-membrane-transport.netlify.app/) · [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/)
+[Open Cell Organelles](https://dr-garcia-cell-organelles.netlify.app/) · [Chapter 3 Cells](https://dr-garcia-composite-cell.netlify.app/) · [Membrane Transport](https://dr-garcia-membrane-transport.netlify.app/) · [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/)
 
 [GitHub repository](https://github.com/victogarcia4/dr-garcia-cell-organelles) · [Course alignment](plan.md)
 
